@@ -48,6 +48,8 @@ O método que percorre essas dimensões, do lote à rua, ao bairro, à cidade e 
 
 Uma conclusão preliminar aqui nunca é "viável" ou "inviável". Ela é um entre cinco estados de saída: prosseguir, prosseguir com condicionantes, aprofundar antes de decidir, reformular a hipótese, suspender a análise. E declara o nível de confiança que a sustenta.
 
+Existe ainda um sexto estado, e ele não é sobre o terreno: **insuficiente**, quando o material recebido não permite classificar.
+
 ---
 
 ### Repositórios
