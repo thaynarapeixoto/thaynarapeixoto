@@ -57,8 +57,9 @@ Uma conclusão preliminar aqui nunca é "viável" ou "inviável". Ela é um entr
 | [**primeira-leitura-do-terreno**](https://github.com/thaynarapeixoto/primeira-leitura-do-terreno) | O guia gratuito, a ficha de uma página, o checklist de triagem, as fontes públicas e um exemplo fictício aplicado do início ao fim. É por aqui que se começa. |
 | [**do-lote-a-cidade**](https://github.com/thaynarapeixoto/do-lote-a-cidade) | O método completo, instalável como plugin do Claude Code. Oito dimensões, o Protocolo C/I/P e um calculador de outorga onerosa que devolve o valor junto da procedência de cada insumo. |
 | [**dados-abertos-goiania**](https://github.com/thaynarapeixoto/dados-abertos-goiania) | Catálogo das bases públicas de Goiânia, com origem documentada de cada uma, as lacunas conhecidas e a lista dos números que circulam sem fonte primária. |
+| [**goiania-sob-analise**](https://github.com/thaynarapeixoto/goiania-sob-analise) | Bibliografia aberta da cidade: cerca de 190 referências verificadas em oito eixos, com autoria nomeada, o registro do que ainda não foi estudado e a correção do que circula com crédito errado. |
 
-Em preparação: `fontes-territoriais-brasil`, diretório nacional de fontes públicas; `territorio-sob-analise`, estudos de caso; e `goiania-sob-analise`, série editorial urbana.
+Em preparação: `fontes-territoriais-brasil`, diretório nacional de fontes públicas, e `territorio-sob-analise`, estudos de caso.
 
 Nenhum repositório vai ao ar sem conteúdo real, licença, fontes citáveis e declaração de limitações.
 
