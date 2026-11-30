@@ -52,6 +52,13 @@ Existe ainda um sexto estado, e ele não é sobre o terreno: **insuficiente**, q
 
 ---
 
+### Comece por aqui
+
+- Quer aprender o protocolo e aplicá-lo sem IA: [primeira-leitura-do-terreno](https://github.com/thaynarapeixoto/primeira-leitura-do-terreno).
+- Quer usar um agente no Claude Code: [do-lote-a-cidade](https://github.com/thaynarapeixoto/do-lote-a-cidade).
+- Quer fazer pré-estudo com cruzamento normativo: [arquiteto-senior-br](https://github.com/thaynarapeixoto/arquiteto-senior-br).
+- Quer localizar a origem de uma regra ou base pública: [fontes-urbanas-br](https://github.com/thaynarapeixoto/fontes-urbanas-br).
+
 ### Repositórios
 
 | Repositório | O que entrega |
