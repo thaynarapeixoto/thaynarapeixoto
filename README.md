@@ -78,7 +78,9 @@ O material organiza a investigação. Ele não substitui legislação vigente, c
 
 ### Também neste perfil
 
-`devocional-os` e `vida-em-ordem` são projetos pessoais, sem relação com o território profissional. Ficam públicos porque foram feitos para serem usados.
+`assessor-de-vida`, `devocional-os` e `vida-em-ordem` são projetos pessoais, sem relação com o território profissional. Ficam públicos porque foram feitos para serem usados.
+
+- [**assessor-de-vida**](https://github.com/thaynarapeixoto/assessor-de-vida): skill de organização pessoal para transformar prioridades, compromissos e energia disponível em uma semana possível.
 
 ---
 
