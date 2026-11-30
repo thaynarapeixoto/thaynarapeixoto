@@ -1,4 +1,4 @@
-# Thaynara Peixoto Guimarães
+# Thaynara Peixoto 
 
 Arquiteta e urbanista. Publico ferramentas abertas para investigar terrenos, organizar fontes e transformar tarefas reais em fluxos mais claros.
 
