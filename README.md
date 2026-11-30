@@ -22,7 +22,6 @@ Arquiteta e urbanista. Publico ferramentas abertas para investigar terrenos, org
 ## Apps pessoais
 
 - [**devocional-os**](https://github.com/thaynarapeixoto/devocional-os): app devocional mobile-first, local e sem conta.
-- [**vida-em-ordem**](https://github.com/thaynarapeixoto/vida-em-ordem): dashboard pessoal para rotina, treino, saúde e planejamento.
 
 Cada repositório tem instruções de uso, exemplos e limites no próprio README.
 
